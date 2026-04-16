@@ -1,0 +1,11 @@
+agents:
+  code-reviewer:
+    current_version: "v2"
+    description: "Code review prompt for Python analysis"
+    versions:
+      v1:
+        path: "code-reviewer/v1/prompt.yaml"
+        description: "Basic code review"
+      v2:
+        path: "code-reviewer/v2/prompt.yaml"
+        description: "Enhanced review with security focus"

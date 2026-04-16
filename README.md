@@ -41,6 +41,15 @@ Avaliação sistemática de prompts e LLMs:
 - Comparação pairwise de prompts
 - Integração com LangSmith e Langfuse
 
+### 8-desafio
+Desafio final integrando todas as técnicas do curso:
+- Análise zero-shot e role-based de código
+- Few-shot learning com Chain of Thought
+- Tree of Thoughts para revisão arquitetural
+- Prompt chaining em pipeline de análise
+- Versionamento de prompts com YAML
+- Avaliação comparativa com LLM-as-Judge
+
 ## Configuração do Ambiente
 
 **Importante:** Cada pasta do curso é auto-contida, possuindo seu próprio ambiente virtual, arquivo de dependências (requirements.txt) e configuração de variáveis de ambiente (.env).

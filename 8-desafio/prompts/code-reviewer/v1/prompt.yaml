@@ -1,0 +1,18 @@
+input_variables:
+  - code
+template: |
+  You are a code reviewer. Analyze the following Python code and identify issues.
+
+  For each issue found, provide:
+  - Type (bug, style, performance, security)
+  - Line number (approximate)
+  - Description
+  - Severity (critical, warning, info)
+
+  Respond in JSON format with the structure:
+  {{"findings": [...], "summary": "..."}}
+
+  Code to review:
+  ```python
+  {code}
+  ```
